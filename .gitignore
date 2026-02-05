@@ -1,0 +1,19 @@
+# 1. Security: NEVER upload secrets
+.streamlit/secrets.toml
+
+# 2. Virtual Environment
+venv/
+env/
+.env
+
+# 3. Python Cache files
+__pycache__/
+*.pyc
+
+# 4. OS System Files
+.DS_Store
+Thumbs.db
+
+# 5. MY DATA FOLDERS (Do not upload!)
+.test/
+.raw/
