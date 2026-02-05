@@ -13,9 +13,6 @@ st.set_page_config(page_title="Audit Tool", layout="wide")
 # ==========================================
 # 0. SECURITY (Project Password Only)
 # ==========================================
-# Layer 1 (Email Access) is handled by Streamlit Cloud Settings.
-# This code handles Layer 2 (Data Protection).
-
 def check_password():
     """Checks the shared password stored in secrets."""
     def password_entered():
@@ -45,12 +42,7 @@ if not check_password():
 # ==========================================
 
 st.title("📊 Zoho vs Location Reconciliation Tool")
-st.markdown("""
-**New Feature:** "Missing in Zoho" reports are now fully formatted for import with:
-* **Status:** Draft | **Exchange Rate:** 1 | **Taxes:** 0
-* **Smart GST Treatment:** 'business_sez' if tax is 0, else 'business_gst'.
-* **Reporting Tags:** Automatically added for SubLocation, Location, and Department.
-""")
+st.markdown("Upload your files below to begin the audit.")  # <--- CHANGED THIS LINE
 
 # ==========================================
 # 1. HELPER FUNCTIONS & MAPPING
